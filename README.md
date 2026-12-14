@@ -1,5 +1,5 @@
 # projeto integrado
-O projeto integrado de Wagner Martins Santana para a PUC Minas apresenta uma aplicação MVC completa, com um front-end desenvolvido usando Thymeleaf, Bootstrap, HTML e CSS, integrado a um banco de dados PostgreSQL. Além disso, o projeto inclui testes JUnit e documentação detalhada feita com o Swagger OpenAPI.
+O projeto integrado de Wagner Martins Santana apresenta uma aplicação MVC completa, com um front-end desenvolvido usando Thymeleaf, Bootstrap, HTML e CSS, integrado a um banco de dados PostgreSQL. Além disso, o projeto inclui testes JUnit e documentação detalhada feita com o Swagger OpenAPI.
 
 ## Tecnologias
 Para o desenvolvimento da aplicação, foram utilizadas às tecnologias e libs abaixo:
